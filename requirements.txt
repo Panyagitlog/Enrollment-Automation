@@ -1,0 +1,8 @@
+pandas
+openpyxl
+pdfplumber
+pytesseract
+pdf2image
+Pillow
+customtkinter
+rapidfuzz

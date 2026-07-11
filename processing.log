@@ -1,0 +1,28 @@
+2026-05-21 16:14:41,555 - ERROR - Critical error: cannot unpack non-iterable NoneType object
+2026-05-21 16:15:03,762 - ERROR - Critical error: cannot unpack non-iterable NoneType object
+2026-06-17 12:40:17,899 - ERROR - Critical error: Excel missing required columns: Code, Aadhaar Number, Course Start Date, Course End Date
+2026-06-17 12:40:59,963 - ERROR - Critical error: Excel missing required columns: Code, Aadhaar Number, Course Start Date, Course End Date
+2026-06-17 12:41:22,504 - ERROR - Critical error: Excel missing required columns: Code, Aadhaar Number, Course Start Date, Course End Date
+2026-06-17 15:34:40,851 - ERROR - Critical error: Invalid value '100' for dtype 'str'. Value should be a string or missing value, got 'int' instead.
+2026-06-17 15:34:58,730 - ERROR - Critical error: Invalid value '100' for dtype 'str'. Value should be a string or missing value, got 'int' instead.
+2026-06-17 15:37:01,024 - ERROR - Critical error: Invalid value '100' for dtype 'str'. Value should be a string or missing value, got 'int' instead.
+2026-06-17 15:38:43,514 - ERROR - Critical error: Invalid value '100' for dtype 'str'. Value should be a string or missing value, got 'int' instead.
+2026-06-17 16:12:59,831 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:08,905 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:16,203 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:16,459 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:17,935 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:18,164 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:18,377 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:18,598 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:18,940 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:19,186 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:19,417 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:19,608 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:19,828 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:21,219 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:19:25,152 - ERROR - Critical error: name 'extracted' is not defined
+2026-06-17 16:54:56,309 - ERROR - Critical error: name 'extracted' is not defined
+2026-07-11 11:57:34,151 - ERROR - Critical error: name 'extracted' is not defined
+2026-07-11 11:57:54,343 - ERROR - Critical error: name 'extracted' is not defined
+2026-07-11 11:58:28,422 - ERROR - Critical error: name 'extracted' is not defined
